@@ -1,0 +1,34 @@
+# 1. Logo
+
+# 2. Modelo Verbal definitivo
+
+El proyecto busca desarrollar una plataforma de e-commerce para un emprendimiento familiar ubicado en Barbosa, que se dedica a la producción de miel de abejas y a la realización de recorridos turísticos en su finca. La solución permitirá que los clientes puedan adquirir miel de forma sencilla a través de un carrito de compras en línea, y al mismo tiempo realizar reservas digitales para las visitas guiadas, en las que se muestra el proceso de producción de la miel y se promueve la educación ambiental sobre la apicultura.
+
+### Alcance del proyecto
+
+* Diseño y desarrollo del sitio web adaptado a dispositivos móviles y de escritorio.
+
+* Implementación de un carrito de compras, con pasarela de pagos segura para la adquisición de la miel.
+
+* Módulo de gestión de reservas, que permitirá programar y administrar las visitas a la finca.
+
+* Panel administrativo, para que los emprendedores puedan gestionar inventarios, pedidos, reservas y clientes, descargar archivo Excel con la información de las ventas.
+
+* Sección informativa, que muestre la historia del emprendimiento, la importancia de la apicultura y la experiencia del recorrido turístico.
+
+### Actores involucrados
+
+* Emprendedores familiares: responsables de la producción de la miel y de ofrecer las visitas guiadas.
+* Clientes y turistas: personas interesadas en comprar miel natural y en participar de la experiencia educativa en la finca.
+* Equipo de desarrollo: encargados del diseño, programación y puesta en marcha de la plataforma.
+* Administradores de la plataforma: miembros de la familia que gestionarán los pedidos, reservas y atención al cliente.
+
+### Beneficio de la propuesta
+
+La propuesta permitirá a los emprendedores ampliar su mercado al integrar las ventas digitales, mejorar la gestión de sus productos y servicios y optimizar la organización de las visitas a la finca. Para los clientes, representará un canal confiable y accesible para adquirir miel de calidad y reservar experiencias relacionadas con la apicultura. Finalmente, ayuda a la generación de nuevas oportunidades económicas locales.
+
+# 3. Diagrama de Clases
+<img width="813" height="846" alt="diagrama de clases" src="https://github.com/user-attachments/assets/c2b42317-ac1e-47e2-94e6-8789d704d656" />
+
+# 4. Diagrama de Arquitectura 
+![diagrama de arquitectura mvt](https://github.com/user-attachments/assets/d572ae3b-bca1-4b58-8613-b8952cefe4d5)
