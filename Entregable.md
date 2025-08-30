@@ -30,7 +30,9 @@ El proyecto busca desarrollar una plataforma de e-commerce para un emprendimient
 La propuesta permitirá a los emprendedores ampliar su mercado al integrar las ventas digitales, mejorar la gestión de sus productos y servicios y optimizar la organización de las visitas a la finca. Para los clientes, representará un canal confiable y accesible para adquirir miel de calidad y reservar experiencias relacionadas con la apicultura. Finalmente, ayuda a la generación de nuevas oportunidades económicas locales.
 
 # 3. Diagrama de Clases
-<img width="813" height="846" alt="diagrama de clases" src="https://github.com/user-attachments/assets/c2b42317-ac1e-47e2-94e6-8789d704d656" />
+<img width="813" height="846" alt="diagrama de clases" src="https://github.com/user-attachments/assets/3d7c433f-0ef2-4236-b8cd-4a886c72aa4b" />
+
+
 
 # 4. Diagrama de Arquitectura 
-![diagrama de arquitectura mvt](https://github.com/user-attachments/assets/d572ae3b-bca1-4b58-8613-b8952cefe4d5)
+![diagrama de arquitectura mvt](https://github.com/user-attachments/assets/4280a3d7-95db-4271-ba11-739eacbb56b2)
