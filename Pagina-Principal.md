@@ -98,5 +98,7 @@ Usar fragmentos reusables como navbar y footer
 * Trabajar en tu rama propia, no directamente en el main
 * Realizar push progresivos, no todo el desarrollo en un solo push
 
+# Funciones especiales y pantallazos
+Aquí podrán observar las funcionalidades epeciales que se implementaron en nuestro proyecto 
 
 
