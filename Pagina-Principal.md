@@ -100,5 +100,5 @@ Usar fragmentos reusables como navbar y footer
 
 # Funciones especiales y pantallazos
 Aquí podrán observar las funcionalidades epeciales que se implementaron en nuestro proyecto 
-
+[Funciones Principales](https://github.com/alexahurtado08/EternaPrimaveraa/wiki/Funciones-especiales)
 
