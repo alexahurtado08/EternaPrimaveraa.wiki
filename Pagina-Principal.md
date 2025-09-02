@@ -39,6 +39,7 @@ La propuesta permitirá a los emprendedores ampliar su mercado al integrar las v
 ![diagrama de arquitectura mvt](https://github.com/user-attachments/assets/4280a3d7-95db-4271-ba11-739eacbb56b2)
 
 # Estilo de programación 
+
 ## 1. Arquitectura limpia y modular:
 Dividir apps según su dominio.
 Mantener cada app con su modelo, vista, template y url. 
@@ -79,3 +80,23 @@ Con extends para todo
 
 ### Fragmentos:
 Usar fragmentos reusables como navbar y footer
+
+# Reglas de programación
+
+## 1. Comentarios claros y concisos 
+* El código debe tener comentarios claros y cortos sobre su funcionamiento
+
+## 2. Uso de entorno virtual
+* Crear y activar entorno virtual para desarrollo del proyecto
+
+## 3. Practicas de seguridad 
+* Usar el archivo .gitignore para aquellas carpetas/archivos que por tena de seguridad o ligereza no deben * subirse al repositorio.
+* En caso de requerir claves o tokens hacer uso de un archivo .env 
+
+## 4. Reglas para el git 
+* Realizar commits claros y descriptivos
+* Trabajar en tu rama propia, no directamente en el main
+* Realizar push progresivos, no todo el desarrollo en un solo push
+
+
+
