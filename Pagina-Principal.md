@@ -1,8 +1,9 @@
-# 1. Logo
+# Entregable
+## 1. Logo
 ![logo](https://github.com/user-attachments/assets/7f765021-8507-4a50-9d6d-9547e3001f2a)
 
 
-# 2. Modelo Verbal definitivo
+## 2. Modelo Verbal definitivo
 
 El proyecto busca desarrollar una plataforma de e-commerce para un emprendimiento familiar ubicado en Barbosa, que se dedica a la producción de miel de abejas y a la realización de recorridos turísticos en su finca. La solución permitirá que los clientes puedan adquirir miel de forma sencilla a través de un carrito de compras en línea, y al mismo tiempo realizar reservas digitales para las visitas guiadas, en las que se muestra el proceso de producción de la miel y se promueve la educación ambiental sobre la apicultura.
 
@@ -29,10 +30,52 @@ El proyecto busca desarrollar una plataforma de e-commerce para un emprendimient
 
 La propuesta permitirá a los emprendedores ampliar su mercado al integrar las ventas digitales, mejorar la gestión de sus productos y servicios y optimizar la organización de las visitas a la finca. Para los clientes, representará un canal confiable y accesible para adquirir miel de calidad y reservar experiencias relacionadas con la apicultura. Finalmente, ayuda a la generación de nuevas oportunidades económicas locales.
 
-# 3. Diagrama de Clases
+## 3. Diagrama de Clases
 <img width="813" height="846" alt="diagrama de clases" src="https://github.com/user-attachments/assets/3d7c433f-0ef2-4236-b8cd-4a886c72aa4b" />
 
 
 
-# 4. Diagrama de Arquitectura 
+## 4. Diagrama de Arquitectura 
 ![diagrama de arquitectura mvt](https://github.com/user-attachments/assets/4280a3d7-95db-4271-ba11-739eacbb56b2)
+
+# Estilo de programación 
+## 1. Arquitectura limpia y modular:
+Dividir apps según su dominio.
+Mantener cada app con su modelo, vista, template y url. 
+
+## 2. Convención de nombres
+### Clases: 
+Notación CamelCase 
+### Funciones/métodos:
+Notación nake_case
+### Variables:
+Notación snake_case
+### Templates:
+Notación snake_case
+### Archivos:
+Minu´scula con guión bajo
+
+## 3. Separación de responsabilidades 
+### Modelos:
+Solo lógica de datos
+
+### Vistas:
+
+Solo control de flujo 
+### Templates:
+
+Sin lógica compleja 
+### Forms: 
+
+Validación de entradas
+
+### Services/Utils:
+Lógica de negocio reutulizable 
+
+## 4. Plantillas reutilizables:
+
+### Base template: 
+Con extends para todo 
+
+### Fragmentos:
+Usar fragmentos reusables como navbar y footer
