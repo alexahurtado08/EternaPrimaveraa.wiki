@@ -15,6 +15,7 @@ Gracias a la integración con Chart.js, los datos se visualizan en gráficas din
 -Descripción: El administrador tiene la posibilidad de exportar en un archivo Excel todos los pedidos que estén en estado "pagado". Esta funcionalidad genera un informe que no solo incluye el encabezado con datos del pedido (id,usuario,direccion, fecha, estado y total), sino también el detalle de los productos seleccionados por el cliente.
 
 -Archivo: pedidos/views.py
+
 -Línea de inicio: def exportar_pedidos_excel(request): → línea 137.
 
 # 3. Generación de PDF de confirmación de pedido
