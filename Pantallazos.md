@@ -1,7 +1,9 @@
 # Nuestras secciones más importantes son: pedido , producto, carrito
 ## vista administrador
 ### pedido
-![pedido_admin](https://github.com/user-attachments/assets/572ce3d7-13fc-415b-8cba-1c9490d7bafd)
+![pedidos admin excel](https://github.com/user-attachments/assets/a4362ed7-bed7-4abc-82e7-2ee8e2c11863)
+![excel pedidos](https://github.com/user-attachments/assets/2595d28b-f383-4bac-b021-b4cd02aa9868)
+
 ### productos 
 ![producto admine](https://github.com/user-attachments/assets/124af856-1b8e-47e5-aa5c-c5929e453cb2)
 ![agrrgar producto](https://github.com/user-attachments/assets/1598c6b8-9e22-4248-adb2-5e79ebb097cc)
