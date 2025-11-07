@@ -9,6 +9,8 @@ Para esta entrega se realizaron varias correcciones propuestas por el docente en
 
 # Diagrama de arquitectura actualizado
 
+![Imagen de WhatsApp 2025-11-07 a las 10 04 45_887021c1](https://github.com/user-attachments/assets/46b020d3-1fa6-4630-a310-85af19640a01)
+
 # Entrega actual
 ## Traducción
 Actualmente el sistema se encuentra habilitado para ser usado en 2 idiomas, inglés y español, esto puede ser seleccionado desde la navbar en donde se encontrará un menú desplegable.
@@ -23,7 +25,7 @@ Todas las pruebas aplicadas fueron exitosas.
 
 ## Consumo Api externa 
 
-En nuestro caso estamos consumiendo la Api de ............., esta Api nos permite obtener el clima de varias ciudades, en nuestro caso la estamos usando con el municipio de Barbosa ya que allí se encuentra ubicada la finca, esta es visible en todas las páginas de nuestra app en la navbar, su principal funcionalidad es observar el estado del clima en caso de que estes interesado en programar uan reserva.
+En nuestro caso estamos consumiendo la Api de OpenWeater, esta Api nos permite obtener el clima de varias ciudades, en nuestro caso la estamos usando con el municipio de Barbosa ya que allí se encuentra ubicada la finca, esta es visible en todas las páginas de nuestra app en la navbar, su principal funcionalidad es observar el estado del clima en caso de que estes interesado en programar uan reserva.
 
 ## Inversión de dependencias
 
